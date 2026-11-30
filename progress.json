@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:59:51.883Z",
+  "generated_at": "2026-11-30T10:31:56.670Z",
   "items": {
     "math:39": {
       "kind": "math",
@@ -1903,6 +1903,17 @@
       "last_pushed_at": "2026-11-30T10:00:01.237Z",
       "language": "python",
       "lines": 15
+    },
+    "math:141": {
+      "kind": "math",
+      "id": "141",
+      "title": "Gradient of a Weight Shared Across Passes",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/141",
+      "path": "math/0141-gradient-of-a-weight-shared-across-passes",
+      "first_solved_at": "2026-11-30T10:32:05.893Z",
+      "last_pushed_at": "2026-11-30T10:32:05.893Z"
     }
   }
 }
