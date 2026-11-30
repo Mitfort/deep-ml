@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:31:56.670Z",
+  "generated_at": "2026-11-30T11:57:18.039Z",
   "items": {
     "math:39": {
       "kind": "math",
@@ -1914,6 +1914,19 @@
       "path": "math/0141-gradient-of-a-weight-shared-across-passes",
       "first_solved_at": "2026-11-30T10:32:05.893Z",
       "last_pushed_at": "2026-11-30T10:32:05.893Z"
+    },
+    "problem:884": {
+      "kind": "problem",
+      "id": "884",
+      "title": "Compute a Gradient with PyTorch Autograd",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/884",
+      "path": "problems/0884-compute-a-gradient-with-pytorch-autograd",
+      "first_solved_at": "2026-11-30T11:57:26.945Z",
+      "last_pushed_at": "2026-11-30T11:57:26.945Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
